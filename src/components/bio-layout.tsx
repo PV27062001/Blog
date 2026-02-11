@@ -165,7 +165,7 @@ const ProfileSection = ({ data }: { data: ResumeData['profile'] }) => (
     <section id="profile" className="scroll-mt-20">
         <Card>
             <CardContent className="p-6 md:p-8 flex flex-col md:flex-row items-center gap-6 md:gap-8">
-                <Avatar className="h-24 w-24 md:h-32 md:w-32 border-4 border-primary/20 shadow-lg">
+                <Avatar className="h-24 w-24 md:h-32 md:w-32 shadow-lg">
                     <AvatarImage src={data.avatar.imageUrl} alt={data.name} data-ai-hint={data.avatar.imageHint} />
                     <AvatarFallback>{data.name.substring(0, 2)}</AvatarFallback>
                 </Avatar>
@@ -251,7 +251,7 @@ const AchievementsSection = ({ data }: { data: ResumeData['achievements'] }) => 
       {data.map((achievement, index) => (
         <Card key={index}>
             <CardContent className="p-4 flex items-start gap-4">
-                <Star className="h-5 w-5 text-accent mt-1 shrink-0" />
+                <Star className="h-5 w-5 text-amber-400 fill-amber-300 mt-1 shrink-0" />
                 <div>
                     <h3 className="font-semibold">{achievement.title}</h3>
                     <p className="text-sm text-muted-foreground">{achievement.description}</p>

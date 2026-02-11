@@ -37,21 +37,23 @@ const resumeUpdaterPrompt = ai.definePrompt({
   output: {schema: ResumeUpdaterOutputSchema},
   prompt: `You are an expert at updating online bio blogs from resume data.
 
-  Given the current bio blog content and the content of a resume, you will intelligently update the bio blog to reflect the new information in the resume, maintaining a modern design like the GCP console.
+  Given the current bio blog content and the content of a resume, you will intelligently update the bio blog to reflect the new information in the resume.
 
   Current Bio Blog Content: {{{currentBioBlogContent}}}
 
   Resume Content: {{{resumeText}}}
 
-  Output the complete updated bio blog content with a modern design like GCP console. Ensure that the updated content is well-structured and easy to read.
-  Follow the instructions related to colors, fonts and overall style:
+  Output the complete updated bio blog content.
+  Follow the instructions related to colors, fonts and overall style to match a modern design like the new GCP console:
 
-  - Primary color: Deep indigo (#3F51B5) for a professional and reliable feel.
-  - Background color: Light grey (#F5F5F5) to provide a clean and modern backdrop.
-  - Accent color: Teal (#009688) to highlight key information and call-to-action elements.
-  - Body and headline font: 'Inter', a grotesque-style sans-serif for a modern, machined look.
-  - Use minimalist icons to represent different sections and skills.
-  - Emulate the structure of GCP Console for intuitive navigation.
+  - The overall design should be clean, spacious, and professional.
+  - Use a white background for content cards (#FFFFFF) and a light gray background for the main page (#F8F9FA).
+  - The primary color for interactive elements (like links and buttons) should be a bright, accessible blue (e.g., #4285F4).
+  - Use 'Inter' as the main font for its clean and modern look.
+  - Content should be organized into cards with subtle shadows and rounded corners (approx. 8px).
+  - Use minimalist icons from the Lucide icon set to visually represent sections.
+  - Ensure generous whitespace between elements and sections to improve readability.
+  - Emulate the structure of GCP Console for intuitive navigation and layout.
   `,
 });
 
