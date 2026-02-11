@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "project-1",
+      "description": "Abstract network visualization",
+      "imageUrl": "https://images.unsplash.com/photo-1738082956257-06cde4444b1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhYnN0cmFjdCUyMG5ldHdvcmt8ZW58MHx8fHwxNzcwNzY4NDg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract network"
+    },
+    {
+      "id": "project-2",
+      "description": "Cloud infrastructure diagram",
+      "imageUrl": "https://images.unsplash.com/photo-1768100478883-c1b5d36c3c6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2xvdWQlMjBpbmZyYXN0cnVjdHVyZXxlbnwwfHx8fDE3NzA3MzAxMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cloud infrastructure"
+    },
+    {
+      "id": "project-3",
+      "description": "Code on a dark screen",
+      "imageUrl": "https://images.unsplash.com/photo-1474432978580-3d2a63f706e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkYXJrJTIwY29kZXxlbnwwfHx8fDE3NzA4MTE4MzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dark code"
+    },
+    {
+      "id": "praveen-avatar",
+      "description": "Avatar for Praveen Kumar",
+      "imageUrl": "https://images.unsplash.com/photo-1594672830234-ba4cfe1202dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFuJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzcwNzM2MzE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    }
+  ]
 }
