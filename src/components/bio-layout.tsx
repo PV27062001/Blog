@@ -251,7 +251,7 @@ const AchievementsSection = ({ data }: { data: ResumeData['achievements'] }) => 
       {data.map((achievement, index) => (
         <Card key={index}>
             <CardContent className="p-4 flex items-start gap-4">
-                <Star className="h-5 w-5 text-amber-400 fill-amber-300 mt-1 shrink-0" />
+                <Star className="h-5 w-5 text-amber-400 mt-1 shrink-0" fill="#fcd34d" />
                 <div>
                     <h3 className="font-semibold">{achievement.title}</h3>
                     <p className="text-sm text-muted-foreground">{achievement.description}</p>
